@@ -1,0 +1,18 @@
+:root {
+    --main-font-family: 'Roboto', sans-serif;
+    --main-font-size: 20px;
+    --container-width: 1170px;
+
+    /* Кольори */
+    --bg-color: #ffffff;
+    --text-color: #333333;
+    --overlay-color: rgba(0, 0, 0, 0.4);
+    --accent-color: #ff00ff; /* колір лінії під заголовком */
+    
+    /* Анімації */
+    --transition-speed: 0.3s;
+    --hover-scale: 1.05;
+    
+    /* Радіус карток */
+    --card-radius: 12px;
+}
